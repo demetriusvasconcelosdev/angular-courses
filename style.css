@@ -1,0 +1,155 @@
+:root {
+  --paper: #f5f4ff;
+  --ink: #251d47;
+  --accent: #6238ac;
+  --card: white;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    17px/1.55 system-ui,
+    sans-serif;
+}
+main {
+  max-width: 66rem;
+  margin: auto;
+  padding: clamp(1.2rem, 6vw, 5rem);
+}
+header,
+nav,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+header {
+  border-bottom: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  padding-bottom: 1rem;
+  margin-bottom: 4rem;
+}
+b,
+small {
+  font: 700 0.8rem/1.4 monospace;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+small,
+a {
+  color: var(--accent);
+}
+h1,
+h2 {
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+}
+h1 {
+  font-size: clamp(2.6rem, 7vw, 5.7rem);
+  margin: 1rem 0 2rem;
+}
+h2 {
+  font-size: 2rem;
+  margin: 1rem 0;
+}
+p {
+  max-width: 60ch;
+}
+article,
+form {
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: 1.4rem;
+  background: var(--card);
+  margin: 1rem 0;
+}
+form,
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+.grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.91rem;
+  font-weight: 600;
+}
+input,
+button,
+select,
+textarea,
+.button {
+  font: inherit;
+  border-radius: 0.7rem;
+  padding: 0.9rem 1.2rem;
+  color: inherit;
+  border: 1px solid #8886;
+  background: var(--paper);
+  max-width: 100%;
+  min-width: 0;
+}
+button,
+.button {
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--accent);
+  color: var(--paper);
+  border: 0;
+  text-decoration: none;
+}
+button:hover,
+.button:hover {
+  filter: brightness(0.9);
+}
+input[type="checkbox"] {
+  accent-color: var(--accent);
+  width: 1.3rem;
+  height: 1.3rem;
+}
+.row label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+output {
+  display: block;
+  font-size: 1.2rem;
+  color: var(--accent);
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+img {
+  max-width: 100%;
+  border-radius: 1rem;
+}
+footer {
+  margin-top: 4rem;
+  border-top: 1px solid #8884;
+  padding-top: 1rem;
+  font-size: 0.8rem;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+@media (max-width: 540px) {
+  header {
+    margin-bottom: 2rem;
+  }
+  .row {
+    gap: 0.4rem;
+  }
+  button {
+    padding: 0.7rem;
+  }
+}
